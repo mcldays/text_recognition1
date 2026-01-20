@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv:*)",
+      "Bash(venvScriptsactivate)",
+      "Bash(pip install:*)",
+      "Bash(.\\\\venv\\\\Scripts\\\\python.exe -m pip:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(py --list:*)",
+      "Bash(source venv/Scripts/activate)",
+      "Bash(winget install:*)",
+      "Bash(where:*)",
+      "Bash(ls:*)",
+      "Bash(python:*)",
+      "Bash(curl:*)",
+      "Bash(taskkill /F /FI \"WINDOWTITLE eq *uvicorn*\")",
+      "Bash(tree:*)"
+    ]
+  }
+}

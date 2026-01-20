@@ -1,0 +1,11 @@
+stable-ts>=2.19.1
+openai-whisper
+torch
+torchaudio
+numpy
+tqdm
+packaging
+fastapi
+uvicorn
+python-multipart
+requests
