@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Claude
+.claude/
+
+# Logs
+*.log
+api_test.log
+
+# Test outputs
+test_output*
+api_test_output*
+transcription*
+output*
+
+# Uploads and outputs (будут в volume)
+uploads/*
+outputs/*
+
+# Documentation (опционально, если не нужно в образе)
+# docs/
+# README.md
+# PROJECT_STRUCTURE.md
+
+# Examples (опционально)
+examples/*.mp3

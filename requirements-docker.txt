@@ -1,0 +1,23 @@
+# Оптимизированные зависимости для Docker (только CPU, без CUDA)
+# Используем CPU-only версии PyTorch для уменьшения размера образа
+
+# PyTorch CPU-only версия (вместо полной с CUDA)
+# Используем --extra-index-url чтобы PyPI оставался основным источником
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchaudio
+
+# Основные зависимости
+stable-ts>=2.19.1
+openai-whisper
+numpy
+tqdm
+packaging
+
+# FastAPI и веб-сервер
+fastapi
+uvicorn[standard]
+python-multipart
+
+# HTTP клиент
+requests

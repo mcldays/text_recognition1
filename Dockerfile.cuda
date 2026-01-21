@@ -1,0 +1,68 @@
+# Multi-stage build для CUDA версии (с GPU)
+FROM nvidia/cuda:11.8.0-cudnn8-runtime-ubuntu22.04 as builder
+
+# Устанавливаем Python 3.11
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3.11 \
+    python3.11-venv \
+    python3.11-dev \
+    python3-pip \
+    gcc \
+    g++ \
+    && rm -rf /var/lib/apt/lists/*
+
+# Создаем симлинк для python
+RUN ln -sf /usr/bin/python3.11 /usr/bin/python && \
+    ln -sf /usr/bin/python3.11 /usr/bin/python3
+
+# Создаем виртуальное окружение
+RUN python -m venv /opt/venv
+ENV PATH="/opt/venv/bin:$PATH"
+
+# Копируем requirements (полная CUDA версия)
+COPY requirements.txt .
+
+# Устанавливаем зависимости с CUDA поддержкой
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir -r requirements.txt
+
+# Финальный stage с CUDA runtime
+FROM nvidia/cuda:11.8.0-cudnn8-runtime-ubuntu22.04
+
+# Устанавливаем Python и runtime зависимости
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3.11 \
+    python3.11-venv \
+    ffmpeg \
+    && rm -rf /var/lib/apt/lists/* \
+    && apt-get clean
+
+# Создаем симлинк для python
+RUN ln -sf /usr/bin/python3.11 /usr/bin/python && \
+    ln -sf /usr/bin/python3.11 /usr/bin/python3
+
+# Копируем виртуальное окружение из builder
+COPY --from=builder /opt/venv /opt/venv
+
+# Создаем рабочую директорию
+WORKDIR /app
+
+# Копируем только необходимые файлы
+COPY scripts/ ./scripts/
+
+# Создаем папки для загрузок и результатов
+RUN mkdir -p uploads outputs
+
+# Используем виртуальное окружение
+ENV PATH="/opt/venv/bin:$PATH"
+ENV PYTHONUNBUFFERED=1
+
+# Открываем порт 8000
+EXPOSE 8000
+
+# Healthcheck
+HEALTHCHECK --interval=30s --timeout=10s --start-period=40s --retries=3 \
+    CMD python -c "import requests; requests.get('http://localhost:8000/health')" || exit 1
+
+# Запускаем API сервер
+CMD ["python", "scripts/api_server.py"]

@@ -1,0 +1,1387 @@
+{
+  "text": " Никогда не был зависим Ночью снится клиника На моем теле нет наколок Так сдала бы психика Молодые в стоицизме Это способ выживать Дофаминовая яма снова таблы принимать Люди просто зеркала Я не вижу в них былое Я не вижу в них себя",
+  "segments": [
+    {
+      "start": 11.84,
+      "end": 13.24,
+      "text": " Никогда не был зависим",
+      "seek": null,
+      "tokens": [
+        28448,
+        5590,
+        1725,
+        10059,
+        39673,
+        2165
+      ],
+      "temperature": null,
+      "avg_logprob": null,
+      "compression_ratio": null,
+      "no_speech_prob": null,
+      "words": [
+        {
+          "word": " Никогда",
+          "start": 11.84,
+          "end": 12.28,
+          "probability": 0.3728892467916012,
+          "tokens": [
+            28448,
+            5590
+          ]
+        },
+        {
+          "word": " не",
+          "start": 12.28,
+          "end": 12.48,
+          "probability": 0.9709423780441284,
+          "tokens": [
+            1725
+          ]
+        },
+        {
+          "word": " был",
+          "start": 12.48,
+          "end": 12.68,
+          "probability": 0.9780343174934387,
+          "tokens": [
+            10059
+          ]
+        },
+        {
+          "word": " зависим",
+          "start": 12.68,
+          "end": 13.24,
+          "probability": 0.3212796151638031,
+          "tokens": [
+            39673,
+            2165
+          ]
+        }
+      ]
+    },
+    {
+      "start": 13.36,
+      "end": 14.48,
+      "text": " Ночью снится клиника",
+      "seek": null,
+      "tokens": [
+        2410,
+        4492,
+        15616,
+        42864,
+        8254,
+        33504,
+        19411
+      ],
+      "temperature": null,
+      "avg_logprob": null,
+      "compression_ratio": null,
+      "no_speech_prob": null,
+      "words": [
+        {
+          "word": " Ночью",
+          "start": 13.36,
+          "end": 13.58,
+          "probability": 0.32626076818754274,
+          "tokens": [
+            2410,
+            4492,
+            15616
+          ]
+        },
+        {
+          "word": " снится",
+          "start": 13.58,
+          "end": 13.92,
+          "probability": 0.3409568518400192,
+          "tokens": [
+            42864,
+            8254
+          ]
+        },
+        {
+          "word": " клиника",
+          "start": 13.92,
+          "end": 14.48,
+          "probability": 0.4122079089283943,
+          "tokens": [
+            33504,
+            19411
+          ]
+        }
+      ]
+    },
+    {
+      "start": 14.66,
+      "end": 16.18,
+      "text": " На моем теле нет наколок",
+      "seek": null,
+      "tokens": [
+        11245,
+        9971,
+        1504,
+        15619,
+        387,
+        9916,
+        20955,
+        1227,
+        2637
+      ],
+      "temperature": null,
+      "avg_logprob": null,
+      "compression_ratio": null,
+      "no_speech_prob": null,
+      "words": [
+        {
+          "word": " На",
+          "start": 14.66,
+          "end": 14.68,
+          "probability": 0.4344848692417145,
+          "tokens": [
+            11245
+          ]
+        },
+        {
+          "word": " моем",
+          "start": 14.68,
+          "end": 15.04,
+          "probability": 0.7967051267623901,
+          "tokens": [
+            9971,
+            1504
+          ]
+        },
+        {
+          "word": " теле",
+          "start": 15.04,
+          "end": 15.36,
+          "probability": 0.9374474883079529,
+          "tokens": [
+            15619,
+            387
+          ]
+        },
+        {
+          "word": " нет",
+          "start": 15.36,
+          "end": 15.58,
+          "probability": 0.2659305930137634,
+          "tokens": [
+            9916
+          ]
+        },
+        {
+          "word": " наколок",
+          "start": 15.58,
+          "end": 16.18,
+          "probability": 0.24535210678974786,
+          "tokens": [
+            20955,
+            1227,
+            2637
+          ]
+        }
+      ]
+    },
+    {
+      "start": 16.24,
+      "end": 17.44,
+      "text": " Так сдала бы психика",
+      "seek": null,
+      "tokens": [
+        8770,
+        48001,
+        6232,
+        2768,
+        44159,
+        17286
+      ],
+      "temperature": null,
+      "avg_logprob": null,
+      "compression_ratio": null,
+      "no_speech_prob": null,
+      "words": [
+        {
+          "word": " Так",
+          "start": 16.24,
+          "end": 16.3,
+          "probability": 0.022251838818192482,
+          "tokens": [
+            8770
+          ]
+        },
+        {
+          "word": " сдала",
+          "start": 16.3,
+          "end": 16.6,
+          "probability": 0.3352763556758873,
+          "tokens": [
+            48001,
+            6232
+          ]
+        },
+        {
+          "word": " бы",
+          "start": 16.6,
+          "end": 16.8,
+          "probability": 0.35308417677879333,
+          "tokens": [
+            2768
+          ]
+        },
+        {
+          "word": " психика",
+          "start": 16.8,
+          "end": 17.44,
+          "probability": 0.7090856730937958,
+          "tokens": [
+            44159,
+            17286
+          ]
+        }
+      ]
+    },
+    {
+      "start": 17.74,
+      "end": 19.08,
+      "text": " Молодые в стоицизме",
+      "seek": null,
+      "tokens": [
+        3493,
+        16574,
+        5312,
+        740,
+        13552,
+        30321,
+        1544,
+        30522
+      ],
+      "temperature": null,
+      "avg_logprob": null,
+      "compression_ratio": null,
+      "no_speech_prob": null,
+      "words": [
+        {
+          "word": " Молодые",
+          "start": 17.74,
+          "end": 18.16,
+          "probability": 0.7618593573570251,
+          "tokens": [
+            3493,
+            16574,
+            5312
+          ]
+        },
+        {
+          "word": " в",
+          "start": 18.16,
+          "end": 18.36,
+          "probability": 0.014727938920259476,
+          "tokens": [
+            740
+          ]
+        },
+        {
+          "word": " стоицизме",
+          "start": 18.36,
+          "end": 19.08,
+          "probability": 0.12663411841867855,
+          "tokens": [
+            13552,
+            30321,
+            1544,
+            30522
+          ]
+        }
+      ]
+    },
+    {
+      "start": 19.22,
+      "end": 20.34,
+      "text": " Это способ выживать",
+      "seek": null,
+      "tokens": [
+        6684,
+        23677,
+        2840,
+        1820,
+        20566
+      ],
+      "temperature": null,
+      "avg_logprob": null,
+      "compression_ratio": null,
+      "no_speech_prob": null,
+      "words": [
+        {
+          "word": " Это",
+          "start": 19.22,
+          "end": 19.28,
+          "probability": 0.0965932086110115,
+          "tokens": [
+            6684
+          ]
+        },
+        {
+          "word": " способ",
+          "start": 19.28,
+          "end": 19.6,
+          "probability": 0.9313824772834778,
+          "tokens": [
+            23677
+          ]
+        },
+        {
+          "word": " выживать",
+          "start": 19.6,
+          "end": 20.34,
+          "probability": 0.765845000743866,
+          "tokens": [
+            2840,
+            1820,
+            20566
+          ]
+        }
+      ]
+    },
+    {
+      "start": 20.52,
+      "end": 23.34,
+      "text": " Дофаминовая яма снова таблы принимать",
+      "seek": null,
+      "tokens": [
+        31695,
+        3619,
+        1685,
+        27499,
+        4251,
+        2552,
+        14229,
+        36114,
+        1069,
+        3771,
+        30975,
+        44396,
+        2209
+      ],
+      "temperature": null,
+      "avg_logprob": null,
+      "compression_ratio": null,
+      "no_speech_prob": null,
+      "words": [
+        {
+          "word": " Дофаминовая",
+          "start": 20.52,
+          "end": 21.4,
+          "probability": 0.35046640001237395,
+          "tokens": [
+            31695,
+            3619,
+            1685,
+            27499,
+            4251
+          ]
+        },
+        {
+          "word": " яма",
+          "start": 21.4,
+          "end": 21.8,
+          "probability": 0.37235429137945175,
+          "tokens": [
+            2552,
+            14229
+          ]
+        },
+        {
+          "word": " снова",
+          "start": 21.8,
+          "end": 22.08,
+          "probability": 0.9460996985435486,
+          "tokens": [
+            36114
+          ]
+        },
+        {
+          "word": " таблы",
+          "start": 22.08,
+          "end": 22.56,
+          "probability": 0.2720252228124688,
+          "tokens": [
+            1069,
+            3771,
+            30975
+          ]
+        },
+        {
+          "word": " принимать",
+          "start": 22.56,
+          "end": 23.34,
+          "probability": 0.6421966701745987,
+          "tokens": [
+            44396,
+            2209
+          ]
+        }
+      ]
+    },
+    {
+      "start": 23.58,
+      "end": 25.3,
+      "text": " Люди просто зеркала",
+      "seek": null,
+      "tokens": [
+        25968,
+        14016,
+        8221,
+        1423,
+        1135,
+        755,
+        6232
+      ],
+      "temperature": null,
+      "avg_logprob": null,
+      "compression_ratio": null,
+      "no_speech_prob": null,
+      "words": [
+        {
+          "word": " Люди",
+          "start": 23.58,
+          "end": 24.34,
+          "probability": 0.7756341993808746,
+          "tokens": [
+            25968,
+            14016
+          ]
+        },
+        {
+          "word": " просто",
+          "start": 24.34,
+          "end": 24.68,
+          "probability": 0.9639161825180054,
+          "tokens": [
+            8221
+          ]
+        },
+        {
+          "word": " зеркала",
+          "start": 24.68,
+          "end": 25.3,
+          "probability": 0.4366658660583198,
+          "tokens": [
+            1423,
+            1135,
+            755,
+            6232
+          ]
+        }
+      ]
+    },
+    {
+      "start": 25.56,
+      "end": 26.98,
+      "text": " Я не вижу в них былое",
+      "seek": null,
+      "tokens": [
+        4857,
+        1725,
+        47813,
+        740,
+        14319,
+        8060,
+        387
+      ],
+      "temperature": null,
+      "avg_logprob": null,
+      "compression_ratio": null,
+      "no_speech_prob": null,
+      "words": [
+        {
+          "word": " Я",
+          "start": 25.56,
+          "end": 25.72,
+          "probability": 0.0004906575777567923,
+          "tokens": [
+            4857
+          ]
+        },
+        {
+          "word": " не",
+          "start": 25.72,
+          "end": 25.82,
+          "probability": 0.9286894798278809,
+          "tokens": [
+            1725
+          ]
+        },
+        {
+          "word": " вижу",
+          "start": 25.82,
+          "end": 26.08,
+          "probability": 0.08245358616113663,
+          "tokens": [
+            47813
+          ]
+        },
+        {
+          "word": " в",
+          "start": 26.08,
+          "end": 26.36,
+          "probability": 0.007005421444773674,
+          "tokens": [
+            740
+          ]
+        },
+        {
+          "word": " них",
+          "start": 26.36,
+          "end": 26.36,
+          "probability": 0.9871025681495667,
+          "tokens": [
+            14319
+          ]
+        },
+        {
+          "word": " былое",
+          "start": 26.36,
+          "end": 26.98,
+          "probability": 0.00020502238476183265,
+          "tokens": [
+            8060,
+            387
+          ]
+        }
+      ]
+    },
+    {
+      "start": 27.0,
+      "end": 28.24,
+      "text": " Я не вижу в них себя",
+      "seek": null,
+      "tokens": [
+        4857,
+        1725,
+        47813,
+        740,
+        14319,
+        15403
+      ],
+      "temperature": null,
+      "avg_logprob": null,
+      "compression_ratio": null,
+      "no_speech_prob": null,
+      "words": [
+        {
+          "word": " Я",
+          "start": 27.0,
+          "end": 27.1,
+          "probability": 0.7618602514266968,
+          "tokens": [
+            4857
+          ]
+        },
+        {
+          "word": " не",
+          "start": 27.1,
+          "end": 27.26,
+          "probability": 0.9911144971847534,
+          "tokens": [
+            1725
+          ]
+        },
+        {
+          "word": " вижу",
+          "start": 27.26,
+          "end": 27.56,
+          "probability": 0.9985646605491638,
+          "tokens": [
+            47813
+          ]
+        },
+        {
+          "word": " в",
+          "start": 27.56,
+          "end": 27.74,
+          "probability": 0.6237093806266785,
+          "tokens": [
+            740
+          ]
+        },
+        {
+          "word": " них",
+          "start": 27.74,
+          "end": 27.82,
+          "probability": 0.9967622756958008,
+          "tokens": [
+            14319
+          ]
+        },
+        {
+          "word": " себя",
+          "start": 27.82,
+          "end": 28.24,
+          "probability": 0.39070069789886475,
+          "tokens": [
+            15403
+          ]
+        }
+      ]
+    }
+  ],
+  "language": "ru",
+  "ori_dict": {
+    "text": " Никогда не был зависим Ночью снится клиника На моем теле нет наколок Так сдала бы психика Молодые в стоицизме Это способ выживать Дофаминовая яма снова таблы принимать Люди просто зеркала Я не вижу в них былое Я не вижу в них себя",
+    "segments": [
+      {
+        "start": 11.84,
+        "end": 13.24,
+        "text": " Никогда не был зависим",
+        "seek": null,
+        "tokens": [
+          28448,
+          5590,
+          1725,
+          10059,
+          39673,
+          2165
+        ],
+        "temperature": null,
+        "avg_logprob": null,
+        "compression_ratio": null,
+        "no_speech_prob": null,
+        "words": [
+          {
+            "word": " Никогда",
+            "start": 11.84,
+            "end": 12.28,
+            "probability": 0.3728892467916012,
+            "tokens": [
+              28448,
+              5590
+            ]
+          },
+          {
+            "word": " не",
+            "start": 12.28,
+            "end": 12.48,
+            "probability": 0.9709423780441284,
+            "tokens": [
+              1725
+            ]
+          },
+          {
+            "word": " был",
+            "start": 12.48,
+            "end": 12.68,
+            "probability": 0.9780343174934387,
+            "tokens": [
+              10059
+            ]
+          },
+          {
+            "word": " зависим",
+            "start": 12.68,
+            "end": 13.24,
+            "probability": 0.3212796151638031,
+            "tokens": [
+              39673,
+              2165
+            ]
+          }
+        ]
+      },
+      {
+        "start": 13.36,
+        "end": 14.48,
+        "text": " Ночью снится клиника",
+        "seek": null,
+        "tokens": [
+          2410,
+          4492,
+          15616,
+          42864,
+          8254,
+          33504,
+          19411
+        ],
+        "temperature": null,
+        "avg_logprob": null,
+        "compression_ratio": null,
+        "no_speech_prob": null,
+        "words": [
+          {
+            "word": " Ночью",
+            "start": 13.36,
+            "end": 13.58,
+            "probability": 0.32626076818754274,
+            "tokens": [
+              2410,
+              4492,
+              15616
+            ]
+          },
+          {
+            "word": " снится",
+            "start": 13.58,
+            "end": 13.92,
+            "probability": 0.3409568518400192,
+            "tokens": [
+              42864,
+              8254
+            ]
+          },
+          {
+            "word": " клиника",
+            "start": 13.92,
+            "end": 14.48,
+            "probability": 0.4122079089283943,
+            "tokens": [
+              33504,
+              19411
+            ]
+          }
+        ]
+      },
+      {
+        "start": 14.66,
+        "end": 16.18,
+        "text": " На моем теле нет наколок",
+        "seek": null,
+        "tokens": [
+          11245,
+          9971,
+          1504,
+          15619,
+          387,
+          9916,
+          20955,
+          1227,
+          2637
+        ],
+        "temperature": null,
+        "avg_logprob": null,
+        "compression_ratio": null,
+        "no_speech_prob": null,
+        "words": [
+          {
+            "word": " На",
+            "start": 14.66,
+            "end": 14.68,
+            "probability": 0.4344848692417145,
+            "tokens": [
+              11245
+            ]
+          },
+          {
+            "word": " моем",
+            "start": 14.68,
+            "end": 15.04,
+            "probability": 0.7967051267623901,
+            "tokens": [
+              9971,
+              1504
+            ]
+          },
+          {
+            "word": " теле",
+            "start": 15.04,
+            "end": 15.36,
+            "probability": 0.9374474883079529,
+            "tokens": [
+              15619,
+              387
+            ]
+          },
+          {
+            "word": " нет",
+            "start": 15.36,
+            "end": 15.58,
+            "probability": 0.2659305930137634,
+            "tokens": [
+              9916
+            ]
+          },
+          {
+            "word": " наколок",
+            "start": 15.58,
+            "end": 16.18,
+            "probability": 0.24535210678974786,
+            "tokens": [
+              20955,
+              1227,
+              2637
+            ]
+          }
+        ]
+      },
+      {
+        "start": 16.24,
+        "end": 17.44,
+        "text": " Так сдала бы психика",
+        "seek": null,
+        "tokens": [
+          8770,
+          48001,
+          6232,
+          2768,
+          44159,
+          17286
+        ],
+        "temperature": null,
+        "avg_logprob": null,
+        "compression_ratio": null,
+        "no_speech_prob": null,
+        "words": [
+          {
+            "word": " Так",
+            "start": 16.24,
+            "end": 16.3,
+            "probability": 0.022251838818192482,
+            "tokens": [
+              8770
+            ]
+          },
+          {
+            "word": " сдала",
+            "start": 16.3,
+            "end": 16.6,
+            "probability": 0.3352763556758873,
+            "tokens": [
+              48001,
+              6232
+            ]
+          },
+          {
+            "word": " бы",
+            "start": 16.6,
+            "end": 16.8,
+            "probability": 0.35308417677879333,
+            "tokens": [
+              2768
+            ]
+          },
+          {
+            "word": " психика",
+            "start": 16.8,
+            "end": 17.44,
+            "probability": 0.7090856730937958,
+            "tokens": [
+              44159,
+              17286
+            ]
+          }
+        ]
+      },
+      {
+        "start": 17.74,
+        "end": 19.08,
+        "text": " Молодые в стоицизме",
+        "seek": null,
+        "tokens": [
+          3493,
+          16574,
+          5312,
+          740,
+          13552,
+          30321,
+          1544,
+          30522
+        ],
+        "temperature": null,
+        "avg_logprob": null,
+        "compression_ratio": null,
+        "no_speech_prob": null,
+        "words": [
+          {
+            "word": " Молодые",
+            "start": 17.74,
+            "end": 18.16,
+            "probability": 0.7618593573570251,
+            "tokens": [
+              3493,
+              16574,
+              5312
+            ]
+          },
+          {
+            "word": " в",
+            "start": 18.16,
+            "end": 18.36,
+            "probability": 0.014727938920259476,
+            "tokens": [
+              740
+            ]
+          },
+          {
+            "word": " стоицизме",
+            "start": 18.36,
+            "end": 19.08,
+            "probability": 0.12663411841867855,
+            "tokens": [
+              13552,
+              30321,
+              1544,
+              30522
+            ]
+          }
+        ]
+      },
+      {
+        "start": 19.22,
+        "end": 20.34,
+        "text": " Это способ выживать",
+        "seek": null,
+        "tokens": [
+          6684,
+          23677,
+          2840,
+          1820,
+          20566
+        ],
+        "temperature": null,
+        "avg_logprob": null,
+        "compression_ratio": null,
+        "no_speech_prob": null,
+        "words": [
+          {
+            "word": " Это",
+            "start": 19.22,
+            "end": 19.28,
+            "probability": 0.0965932086110115,
+            "tokens": [
+              6684
+            ]
+          },
+          {
+            "word": " способ",
+            "start": 19.28,
+            "end": 19.6,
+            "probability": 0.9313824772834778,
+            "tokens": [
+              23677
+            ]
+          },
+          {
+            "word": " выживать",
+            "start": 19.6,
+            "end": 20.34,
+            "probability": 0.765845000743866,
+            "tokens": [
+              2840,
+              1820,
+              20566
+            ]
+          }
+        ]
+      },
+      {
+        "start": 20.52,
+        "end": 23.34,
+        "text": " Дофаминовая яма снова таблы принимать",
+        "seek": null,
+        "tokens": [
+          31695,
+          3619,
+          1685,
+          27499,
+          4251,
+          2552,
+          14229,
+          36114,
+          1069,
+          3771,
+          30975,
+          44396,
+          2209
+        ],
+        "temperature": null,
+        "avg_logprob": null,
+        "compression_ratio": null,
+        "no_speech_prob": null,
+        "words": [
+          {
+            "word": " Дофаминовая",
+            "start": 20.52,
+            "end": 21.4,
+            "probability": 0.35046640001237395,
+            "tokens": [
+              31695,
+              3619,
+              1685,
+              27499,
+              4251
+            ]
+          },
+          {
+            "word": " яма",
+            "start": 21.4,
+            "end": 21.8,
+            "probability": 0.37235429137945175,
+            "tokens": [
+              2552,
+              14229
+            ]
+          },
+          {
+            "word": " снова",
+            "start": 21.8,
+            "end": 22.08,
+            "probability": 0.9460996985435486,
+            "tokens": [
+              36114
+            ]
+          },
+          {
+            "word": " таблы",
+            "start": 22.08,
+            "end": 22.56,
+            "probability": 0.2720252228124688,
+            "tokens": [
+              1069,
+              3771,
+              30975
+            ]
+          },
+          {
+            "word": " принимать",
+            "start": 22.56,
+            "end": 23.34,
+            "probability": 0.6421966701745987,
+            "tokens": [
+              44396,
+              2209
+            ]
+          }
+        ]
+      },
+      {
+        "start": 23.58,
+        "end": 25.3,
+        "text": " Люди просто зеркала",
+        "seek": null,
+        "tokens": [
+          25968,
+          14016,
+          8221,
+          1423,
+          1135,
+          755,
+          6232
+        ],
+        "temperature": null,
+        "avg_logprob": null,
+        "compression_ratio": null,
+        "no_speech_prob": null,
+        "words": [
+          {
+            "word": " Люди",
+            "start": 23.58,
+            "end": 24.34,
+            "probability": 0.7756341993808746,
+            "tokens": [
+              25968,
+              14016
+            ]
+          },
+          {
+            "word": " просто",
+            "start": 24.34,
+            "end": 24.68,
+            "probability": 0.9639161825180054,
+            "tokens": [
+              8221
+            ]
+          },
+          {
+            "word": " зеркала",
+            "start": 24.68,
+            "end": 25.3,
+            "probability": 0.4366658660583198,
+            "tokens": [
+              1423,
+              1135,
+              755,
+              6232
+            ]
+          }
+        ]
+      },
+      {
+        "start": 25.56,
+        "end": 26.98,
+        "text": " Я не вижу в них былое",
+        "seek": null,
+        "tokens": [
+          4857,
+          1725,
+          47813,
+          740,
+          14319,
+          8060,
+          387
+        ],
+        "temperature": null,
+        "avg_logprob": null,
+        "compression_ratio": null,
+        "no_speech_prob": null,
+        "words": [
+          {
+            "word": " Я",
+            "start": 25.56,
+            "end": 25.72,
+            "probability": 0.0004906575777567923,
+            "tokens": [
+              4857
+            ]
+          },
+          {
+            "word": " не",
+            "start": 25.72,
+            "end": 25.82,
+            "probability": 0.9286894798278809,
+            "tokens": [
+              1725
+            ]
+          },
+          {
+            "word": " вижу",
+            "start": 25.82,
+            "end": 26.08,
+            "probability": 0.08245358616113663,
+            "tokens": [
+              47813
+            ]
+          },
+          {
+            "word": " в",
+            "start": 26.08,
+            "end": 26.36,
+            "probability": 0.007005421444773674,
+            "tokens": [
+              740
+            ]
+          },
+          {
+            "word": " них",
+            "start": 26.36,
+            "end": 26.36,
+            "probability": 0.9871025681495667,
+            "tokens": [
+              14319
+            ]
+          },
+          {
+            "word": " былое",
+            "start": 26.36,
+            "end": 26.98,
+            "probability": 0.00020502238476183265,
+            "tokens": [
+              8060,
+              387
+            ]
+          }
+        ]
+      },
+      {
+        "start": 27.0,
+        "end": 28.24,
+        "text": " Я не вижу в них себя",
+        "seek": null,
+        "tokens": [
+          4857,
+          1725,
+          47813,
+          740,
+          14319,
+          15403
+        ],
+        "temperature": null,
+        "avg_logprob": null,
+        "compression_ratio": null,
+        "no_speech_prob": null,
+        "words": [
+          {
+            "word": " Я",
+            "start": 27.0,
+            "end": 27.1,
+            "probability": 0.7618602514266968,
+            "tokens": [
+              4857
+            ]
+          },
+          {
+            "word": " не",
+            "start": 27.1,
+            "end": 27.26,
+            "probability": 0.9911144971847534,
+            "tokens": [
+              1725
+            ]
+          },
+          {
+            "word": " вижу",
+            "start": 27.26,
+            "end": 27.56,
+            "probability": 0.9985646605491638,
+            "tokens": [
+              47813
+            ]
+          },
+          {
+            "word": " в",
+            "start": 27.56,
+            "end": 27.74,
+            "probability": 0.6237093806266785,
+            "tokens": [
+              740
+            ]
+          },
+          {
+            "word": " них",
+            "start": 27.74,
+            "end": 27.82,
+            "probability": 0.9967622756958008,
+            "tokens": [
+              14319
+            ]
+          },
+          {
+            "word": " себя",
+            "start": 27.82,
+            "end": 28.24,
+            "probability": 0.39070069789886475,
+            "tokens": [
+              15403
+            ]
+          }
+        ]
+      }
+    ],
+    "language": null,
+    "ori_dict": {},
+    "regroup_history": "",
+    "nonspeech_sections": [
+      {
+        "start": 0.0,
+        "end": 0.04
+      },
+      {
+        "start": 0.18,
+        "end": 0.38
+      },
+      {
+        "start": 2.76,
+        "end": 3.26
+      },
+      {
+        "start": 4.2,
+        "end": 4.24
+      },
+      {
+        "start": 4.7,
+        "end": 4.74
+      },
+      {
+        "start": 4.94,
+        "end": 4.96
+      },
+      {
+        "start": 6.28,
+        "end": 6.32
+      },
+      {
+        "start": 7.54,
+        "end": 8.68
+      },
+      {
+        "start": 9.0,
+        "end": 9.06
+      },
+      {
+        "start": 9.2,
+        "end": 9.28
+      },
+      {
+        "start": 9.62,
+        "end": 9.64
+      },
+      {
+        "start": 9.66,
+        "end": 9.74
+      },
+      {
+        "start": 21.92,
+        "end": 21.94
+      },
+      {
+        "start": 31.86,
+        "end": 31.88
+      },
+      {
+        "start": 34.58,
+        "end": 35.34
+      }
+    ]
+  },
+  "regroup_history": "",
+  "nonspeech_sections": [
+    {
+      "start": 0.0,
+      "end": 0.04
+    },
+    {
+      "start": 0.18,
+      "end": 0.38
+    },
+    {
+      "start": 2.76,
+      "end": 3.26
+    },
+    {
+      "start": 4.2,
+      "end": 4.24
+    },
+    {
+      "start": 4.7,
+      "end": 4.74
+    },
+    {
+      "start": 4.94,
+      "end": 4.96
+    },
+    {
+      "start": 6.28,
+      "end": 6.32
+    },
+    {
+      "start": 7.54,
+      "end": 8.68
+    },
+    {
+      "start": 9.0,
+      "end": 9.06
+    },
+    {
+      "start": 9.2,
+      "end": 9.28
+    },
+    {
+      "start": 9.62,
+      "end": 9.64
+    },
+    {
+      "start": 9.66,
+      "end": 9.74
+    },
+    {
+      "start": 21.92,
+      "end": 21.94
+    },
+    {
+      "start": 31.86,
+      "end": 31.88
+    },
+    {
+      "start": 34.58,
+      "end": 35.34
+    }
+  ]
+}

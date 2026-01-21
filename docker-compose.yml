@@ -1,0 +1,31 @@
+# Docker Compose для CPU версии (по умолчанию)
+# Для CPU: docker-compose up -d
+# Для CUDA: docker-compose -f docker-compose.cuda.yml up -d
+
+version: '3.8'
+
+services:
+  text-audio-alignment:
+    build:
+      context: .
+      dockerfile: Dockerfile.cpu
+    image: text-audio-alignment:cpu
+    container_name: text-audio-alignment-api-cpu
+    ports:
+      - "8000:8000"
+    volumes:
+      # Монтируем папки для сохранения данных между перезапусками
+      - ./uploads:/app/uploads
+      - ./outputs:/app/outputs
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    # Ограничиваем ресурсы (опционально)
+    deploy:
+      resources:
+        limits:
+          cpus: '4'
+          memory: 4G
+        reservations:
+          cpus: '2'
+          memory: 2G

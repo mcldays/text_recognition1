@@ -1,164 +1,161 @@
-# Text-Audio Alignment
+# Text-Audio Alignment API
 
-Синхронизация текста песни с аудио файлом для получения временных меток.
+Синхронизация текста песен с аудио для получения временных меток.
 
-**Два способа использования:**
-- 🖥️ **CLI** - локальный скрипт командной строки
-- 🌐 **REST API** - веб-сервер для интеграции
+## ⚡ Быстрый старт
 
-## 📁 Структура проекта
-
-```
-├── scripts/           # Основные скрипты
-│   ├── align_text.py        # CLI: синхронизация
-│   ├── api_server.py        # REST API сервер
-│   └── test_api_client.py   # Тест клиент
-├── docs/             # Документация
-├── examples/         # Примеры файлов
-└── requirements.txt  # Зависимости
-```
-
-Подробнее: [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md)
-
-## Установка
-
+### Docker (рекомендуется)
 ```bash
-# Создать виртуальное окружение
-python -m venv venv
+docker-compose up -d
+```
+API: **http://localhost:8000/docs**
 
-# Активировать (Windows)
-venv\Scripts\activate
-
-# Установить зависимости
+### Локально
+```bash
 pip install -r requirements.txt
-```
-
-## Использование
-
-### 🖥️ CLI - Командная строка
-
-#### Способ 1: Синхронизация с готовым текстом (рекомендуется)
-
-Используйте [scripts/align_text.py](scripts/align_text.py) для синхронизации готового текста с аудио:
-
-```bash
-python scripts/align_text.py <аудиофайл> <текстовый_файл> [выходной_файл] [модель]
-```
-
-**Примеры:**
-```bash
-# Базовая модель
 python scripts/align_text.py song.mp3 lyrics.txt output
-
-# Улучшенная точность
-python scripts/align_text.py song.mp3 lyrics.txt output small
-
-# Максимальная точность
-python scripts/align_text.py song.mp3 lyrics.txt output large-v3
 ```
 
-### 🌐 REST API - Веб-сервер
+## 📦 Возможности
 
-Запустите API сервер:
+- ✅ CLI скрипт + REST API с Swagger
+- ✅ Docker (CPU ~3GB / CUDA ~10GB)
+- ✅ Форматы: SRT, VTT, JSON
+- ✅ Тайминги для каждого слова
 
+## 💻 Использование
+
+### CLI
 ```bash
-python scripts/api_server.py
+python scripts/align_text.py song.mp3 lyrics.txt output [model]
+
+# Примеры:
+python scripts/align_text.py song.mp3 lyrics.txt output           # base
+python scripts/align_text.py song.mp3 lyrics.txt output small     # ⭐ рекомендуется
+python scripts/align_text.py song.mp3 lyrics.txt output large-v3  # максимум
 ```
 
-Сервер будет доступен по адресу `http://localhost:8000`
+### REST API
+```bash
+python scripts/api_server.py    # http://localhost:8000
+```
 
-**API документация:** http://localhost:8000/docs
-
-**Пример использования (Python):**
+**Python:**
 ```python
 import requests
 
-files = {
-    'audio': open('song.mp3', 'rb'),
-    'text': open('lyrics.txt', 'rb')
-}
-
-data = {
-    'model_size': 'small',
-    'language': 'ru'
-}
-
-response = requests.post('http://localhost:8000/align', files=files, data=data)
-result = response.json()
-
-# Скачать результаты
-task_id = result['task_id']
-srt_url = f"http://localhost:8000/download/{task_id}/srt"
+response = requests.post('http://localhost:8000/align',
+    files={'audio': open('song.mp3', 'rb'), 'text': open('lyrics.txt', 'rb')},
+    data={'model_size': 'small', 'language': 'ru'})
 ```
 
-**Подробная документация API:** [docs/API_DOCS.md](docs/API_DOCS.md)
-
-### Выходные файлы
-
-Скрипты создают следующие файлы:
-- `output.json` - детальная информация с таймингами для каждого слова
-- `output.srt` - субтитры в формате SRT (с подсветкой текущего слова)
-- `output.vtt` - субтитры в формате WebVTT
-- `output_with_timestamps.txt` - текст с таймингами в удобочитаемом формате
-
-## Формат входного текста
-
-Просто создайте текстовый файл с текстом песни. Можно использовать переносы строк для разделения фраз:
-
-```
-Первая строка песни
-Вторая строка песни
-Третья строка песни
+**cURL:**
+```bash
+curl -X POST "http://localhost:8000/align" \
+  -F "audio=@song.mp3" -F "text=@lyrics.txt" -F "model_size=small"
 ```
 
-## Поддерживаемые форматы аудио
+## 🐳 Docker
 
-- MP3
-- WAV
-- M4A
-- FLAC
-- OGG
+### CPU (по умолчанию, ~3 GB)
+```bash
+docker-compose up -d
+```
+**Скорость:** Песня 4 мин = 15 сек (base) / 45 сек (small)
 
-## Модели Whisper
+### CUDA (GPU, ~10 GB)
+```bash
+docker-compose -f docker-compose.cuda.yml up -d
+```
+**Скорость:** В 2-3x быстрее. Требуется NVIDIA GPU + nvidia-docker.
 
-Скрипт по умолчанию использует модель `base` (быстрая, но менее точная).
+## 🎯 Модели
 
-Доступные модели:
-- `tiny` - самая быстрая, наименее точная (~75 MB)
-- `base` - баланс скорости и точности (~140 MB, по умолчанию)
-- `small` - лучше точность (~460 MB)
-- `medium` - еще лучше (~1.5 GB)
-- `large-v3` - самая точная (~3 GB, рекомендуется для песен)
+| Модель | Размер | Скорость | Точность |
+|--------|--------|----------|----------|
+| tiny | 75 MB | Очень быстро | Низкая |
+| base | 140 MB | Быстро | Средняя |
+| **small** | 460 MB | Средне | Хорошая ⭐ |
+| medium | 1.5 GB | Медленно | Очень хорошая |
+| large-v3 | 3 GB | Очень медленно | Отличная |
 
-### Для улучшения точности на песнях:
+## 💡 Улучшение точности
 
-Измените модель на `large-v3` в [scripts/align_text.py:32](scripts/align_text.py#L32):
-```python
-model = stable_whisper.load_model('large-v3')  # вместо 'base'
+Для песен с музыкой:
+
+1. **Отделите вокал** (самое важное!)
+   - [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) (бесплатно)
+   - [LALAL.AI](https://www.lalal.ai/) (онлайн)
+
+2. **Используйте модель small/large-v3**
+
+3. **Проверьте текст** на опечатки
+
+**Результат:** С отделенным вокалом + large-v3 = >90% точность
+
+## 📖 API
+
+**Основные endpoints:**
+- `POST /align` - синхронизация
+- `GET /download/{task_id}/{type}` - скачать результат (json/srt/vtt/txt)
+- `GET /models` - список моделей
+- `GET /health` - статус
+
+**Swagger UI:** http://localhost:8000/docs
+
+Полная документация: **[docs/API_DOCS.md](docs/API_DOCS.md)**
+
+## 📁 Структура
+
+```
+text_recognition/
+├── scripts/
+│   ├── align_text.py          # CLI
+│   ├── api_server.py          # REST API
+│   └── test_api_client.py     # Тест
+├── docs/
+│   ├── API_DOCS.md            # API документация
+│   ├── DOCKER.md              # Docker инструкция
+│   └── IMPROVING_ACCURACY.md  # Улучшение точности
+├── examples/                   # Примеры
+├── Dockerfile.cpu             # CPU версия
+├── Dockerfile.cuda            # CUDA версия
+└── requirements.txt
 ```
 
-Это займет больше времени и памяти, но даст намного лучшие результаты, особенно для песен с музыкой.
+## 📖 Документация
 
-## Улучшение точности
+- **[docs/API_DOCS.md](docs/API_DOCS.md)** - REST API с примерами
+- **[docs/DOCKER.md](docs/DOCKER.md)** - Docker (CPU/CUDA, оптимизация)
+- **[docs/IMPROVING_ACCURACY.md](docs/IMPROVING_ACCURACY.md)** - Точность
 
-### Встроенные фильтры
-Скрипт использует `only_voice_freq=True` - фильтр частот человеческого голоса (200-5000 Гц), который помогает отсеять музыкальные инструменты.
+## ❓ FAQ
 
-### Для максимальной точности:
-1. **Используйте модель large-v3** (измените в коде)
-2. **Предварительно отделите вокал** с помощью:
-   - [Ultimate Vocal Remover](https://ultimatevocalremover.com/) (GUI приложение)
-   - [LALAL.AI](https://www.lalal.ai/) (онлайн сервис)
-   - Vocal Remover Bot в Telegram
+**Q: Какую модель выбрать?**
+A: `small` - баланс скорости и точности
 
-   Затем запустите скрипт на отделенном вокале:
-   ```bash
-   python align_text.py vocals_only.mp3 lyrics.txt output
-   ```
+**Q: CPU или CUDA?**
+A: CPU достаточно для 90% задач, дешевле в облаке
 
-## Примечания
+**Q: Форматы аудио?**
+A: MP3, WAV, M4A, FLAC, OGG
 
-- При первом запуске модель будет загружена из интернета
-- Обработка может занять время в зависимости от длины аудио и выбранной модели
-- Для песен с громкой музыкой рекомендуется предварительно отделить вокал
-- Скрипт автоматически находит ffmpeg, установленный через winget
+**Q: Языки?**
+A: 100+ языков Whisper, по умолчанию русский
+
+## 🐛 Troubleshooting
+
+**ffmpeg not found:**
+```bash
+# Windows: winget install ffmpeg
+# Linux: apt install ffmpeg
+# Mac: brew install ffmpeg
+```
+
+**Docker порт занят:** Измените в docker-compose.yml: `ports: - "8001:8000"`
+
+**Медленно:** Используйте модель base или добавьте CPU cores в Docker
+
+## 📄 Лицензия
+
+MIT

@@ -14,7 +14,8 @@
       "Bash(python:*)",
       "Bash(curl:*)",
       "Bash(taskkill /F /FI \"WINDOWTITLE eq *uvicorn*\")",
-      "Bash(tree:*)"
+      "Bash(tree:*)",
+      "Bash(docker:*)"
     ]
   }
 }
